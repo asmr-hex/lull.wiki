@@ -1,0 +1,1 @@
+[Wikipedia - Wavetable Theory](https://en.wikibooks.org/wiki/Sound_Synthesis_Theory/Oscillators_and_Wavetables)
